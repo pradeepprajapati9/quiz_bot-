@@ -4630,7 +4630,7 @@
       ],
       "correct": 1,
       "explanation": "पानी का घनत्व 4°C पर अधिकतम होता है, जो कि एक असामान्य गुण है और जलीय जीवन के लिए महत्वपूर्ण है।",
-      "posted": false
+      "posted": true
     },
     {
       "question": "विद्युत प्रतिरोध (electrical resistance) का मात्रक क्या है?",
